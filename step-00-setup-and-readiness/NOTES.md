@@ -5,7 +5,7 @@
 | Check | Passed? | What I read |
 |---|---|---|
 | Claude | Yes | it tells about the customers who have credit limit of above 10,000. Further also it mentions two customers with exact credit limit of 10,000 |
-| Working with my project's coordinator | Yes | Saltmarsh Inn (C007) and Corner Cup Coffee Co. (C026) are at exactly 10,000, so they aren't included. |
+| Working with my project's coordinator | Yes | Never Commit, push |
 
 ## Route
 
